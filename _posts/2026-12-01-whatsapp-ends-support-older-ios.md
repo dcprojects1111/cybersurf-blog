@@ -1,5 +1,5 @@
 ---
-title: "Safari, WhatsApp and Galaxy Fit4: Tech News in Plain English"
+title: "Tech News Roundup: Safari, WhatsApp and Galaxy Fit4"
 date: "2026-12-01"
 image: "/assets/images/whatsapp-ends-support-older-ios.jpg"
 tags: [tech-news]

@@ -1,5 +1,5 @@
 ---
-title: "WhatsApp, Instagram and PS5: Tech News in Plain English"
+title: "Tech News Roundup: WhatsApp, Instagram and PS5"
 date: "2026-12-04"
 image: "/assets/images/refurbished-ps5-preorder.jpg"
 tags: [tech-news]

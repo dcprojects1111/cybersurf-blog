@@ -1,5 +1,5 @@
 ---
-title: "Motorola, Safari and Galaxy S25: Tech News in Plain English"
+title: "Tech News Roundup: Motorola, Safari and Galaxy S25"
 date: "2026-11-30"
 image: "/assets/images/us-ban-samsung-galaxy-s25.jpg"
 tags: [tech-news]
