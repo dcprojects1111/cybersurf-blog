@@ -1,5 +1,5 @@
 ---
-title: "US Ban Threatens Samsung Galaxy S25 Sales"
+title: "Motorola, Safari and Galaxy S25: Tech News in Plain English"
 date: "2026-11-30"
 image: "/assets/images/us-ban-samsung-galaxy-s25.jpg"
 tags: [tech-news]

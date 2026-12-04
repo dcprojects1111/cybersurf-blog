@@ -1,5 +1,5 @@
 ---
-title: "WhatsApp Ends Support for Older iPhone and iPad"
+title: "Safari, WhatsApp and Galaxy Fit4: Tech News in Plain English"
 date: "2026-12-01"
 image: "/assets/images/whatsapp-ends-support-older-ios.jpg"
 tags: [tech-news]

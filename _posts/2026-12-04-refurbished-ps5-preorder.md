@@ -1,5 +1,5 @@
 ---
-title: "Refurbished PS5 Pre‑Orders: What It Means for You"
+title: "WhatsApp, Instagram and PS5: Tech News in Plain English"
 date: "2026-12-04"
 image: "/assets/images/refurbished-ps5-preorder.jpg"
 tags: [tech-news]
