@@ -9,6 +9,14 @@
   {
    "src": "CISA advisories",
    "kind": "cisa",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "ts": "2026-12-07T12:00:00+00:00",
+   "snip": "CISA has added one new vulnerability to its&nbsp; Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerab"
+  },
+  {
+   "src": "CISA advisories",
+   "kind": "cisa",
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
    "ts": "2026-12-04T12:00:00+00:00",
@@ -169,10 +177,10 @@
   {
    "src": "CISA advisories",
    "kind": "cisa",
-   "title": "Critical Java Vulnerability Requires Immediate Patching",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/17/critical-java-vulnerability-requires-immediate-patching",
+   "title": "Siemens Industrial Automation Software Products",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
    "ts": "2026-11-17T12:00:00+00:00",
-   "snip": "Purpose CISA strongly urges organizations to immediately patch the recently disclosed Oracle Java vulnerability CVE-2026-114938 . This critical memory-corruption vulnerability, known as \u201cJava4Shell,\u201d affects the Base64 decoder of the x86-64 HotSpot Java Virtual Machine (JVM), which is part of the Ja"
+   "snip": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remot"
   },
   {
    "src": "CISA advisories",
@@ -217,14 +225,6 @@
   {
    "src": "CISA advisories",
    "kind": "cisa",
-   "title": "Siemens Industrial Software Products",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
-   "ts": "2026-11-17T12:00:00+00:00",
-   "snip": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remot"
-  },
-  {
-   "src": "CISA advisories",
-   "kind": "cisa",
    "title": "Dorsett Controls InfoScan",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-01",
    "ts": "2026-11-17T12:00:00+00:00",
@@ -233,8 +233,8 @@
   {
    "src": "CISA advisories",
    "kind": "cisa",
-   "title": "Siemens Industrial Automation Software Products",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-03",
+   "title": "Siemens Industrial Software Products",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-321-04",
    "ts": "2026-11-17T12:00:00+00:00",
    "snip": "View CSAF Summary On October 21, 2026, the Node.js project released security updates addressing a critical vulnerability in the Brotli decoder bundled with Node.js, commonly referred to as \"Node2Shell\" (tracked as CVE-2026-111497). The vulnerability is an out-of-bounds write that could allow a remot"
   },
@@ -247,5 +247,5 @@
    "snip": "View CSAF Summary The products listed below contain an authentication bypass vulnerability that could allow an on-path attacker to take over the session of a legitimate user and execute arbitrary code with the privileges of the victim user. Siemens is preparing fixes and recommends specific mitigati"
   }
  ],
- "generatedAt": "2026-12-04T23:22:51.856389+00:00"
+ "generatedAt": "2026-12-07T23:38:03.332500+00:00"
 }
