@@ -9,42 +9,10 @@
   {
    "src": "CISA advisories",
    "kind": "cisa",
-   "title": "Siemens Mendix OIDC Provider",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-   "ts": "2026-12-08T12:00:00+00:00",
-   "snip": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provid"
-  },
-  {
-   "src": "CISA advisories",
-   "kind": "cisa",
-   "title": "CISA Malcolm",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
-   "ts": "2026-12-08T12:00:00+00:00",
-   "snip": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm &lt;=v26.10.0 (CVE-2026-117"
-  },
-  {
-   "src": "CISA advisories",
-   "kind": "cisa",
-   "title": "Hitachi Energy RTU500 series CMU",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-   "ts": "2026-12-08T12:00:00+00:00",
-   "snip": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for informatio"
-  },
-  {
-   "src": "CISA advisories",
-   "kind": "cisa",
-   "title": "Siemens Desigo CC, Siveillance Control",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-   "ts": "2026-12-08T12:00:00+00:00",
-   "snip": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of"
-  },
-  {
-   "src": "CISA advisories",
-   "kind": "cisa",
-   "title": "CEFALY Connected",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-   "ts": "2026-12-08T12:00:00+00:00",
-   "snip": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFAL"
+   "title": "CISA Adds Six Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+   "ts": "2026-12-09T12:00:00+00:00",
+   "snip": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerability&nbsp; CVE-2026"
   },
   {
    "src": "CISA advisories",
@@ -57,10 +25,18 @@
   {
    "src": "CISA advisories",
    "kind": "cisa",
-   "title": "Schneider Electric Oracle Java SE and OpenJDK",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+   "title": "Siemens Mendix OIDC Provider",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
    "ts": "2026-12-08T12:00:00+00:00",
-   "snip": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating syst"
+   "snip": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemens Mendix OIDC Provid"
+  },
+  {
+   "src": "CISA advisories",
+   "kind": "cisa",
+   "title": "CEFALY Connected",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+   "ts": "2026-12-08T12:00:00+00:00",
+   "snip": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Equipment v3 8.1 CEFAL"
   },
   {
    "src": "CISA advisories",
@@ -77,6 +53,38 @@
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
    "ts": "2026-12-08T12:00:00+00:00",
    "snip": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or not yet available. Th"
+  },
+  {
+   "src": "CISA advisories",
+   "kind": "cisa",
+   "title": "Schneider Electric Oracle Java SE and OpenJDK",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+   "ts": "2026-12-08T12:00:00+00:00",
+   "snip": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across different operating syst"
+  },
+  {
+   "src": "CISA advisories",
+   "kind": "cisa",
+   "title": "Siemens Desigo CC, Siveillance Control",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+   "ts": "2026-12-08T12:00:00+00:00",
+   "snip": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is a heap-based out-of"
+  },
+  {
+   "src": "CISA advisories",
+   "kind": "cisa",
+   "title": "Hitachi Energy RTU500 series CMU",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+   "ts": "2026-12-08T12:00:00+00:00",
+   "snip": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Actions for informatio"
+  },
+  {
+   "src": "CISA advisories",
+   "kind": "cisa",
+   "title": "CISA Malcolm",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
+   "ts": "2026-12-08T12:00:00+00:00",
+   "snip": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm &lt;=v26.10.0 (CVE-2026-117"
   },
   {
    "src": "CISA advisories",
@@ -113,6 +121,14 @@
   {
    "src": "CISA advisories",
    "kind": "cisa",
+   "title": "WAGO OS Linux",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
+   "ts": "2026-12-01T12:00:00+00:00",
+   "snip": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affe"
+  },
+  {
+   "src": "CISA advisories",
+   "kind": "cisa",
    "title": "Nextgen Healthcare Mirth Connect",
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
    "ts": "2026-12-01T12:00:00+00:00",
@@ -125,14 +141,6 @@
    "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
    "ts": "2026-12-01T12:00:00+00:00",
    "snip": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit &gt;=3.5.4|&lt;=3.7.0 (CVE-2026-12513"
-  },
-  {
-   "src": "CISA advisories",
-   "kind": "cisa",
-   "title": "WAGO OS Linux",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
-   "ts": "2026-12-01T12:00:00+00:00",
-   "snip": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WAGO OS Linux are affe"
   },
   {
    "src": "CISA advisories",
@@ -177,18 +185,18 @@
   {
    "src": "CISA advisories",
    "kind": "cisa",
-   "title": "AutomationDirect C-More EA9 Programming Software",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-   "ts": "2026-11-24T12:00:00+00:00",
-   "snip": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions of AutomationDirect C-More EA"
-  },
-  {
-   "src": "CISA advisories",
-   "kind": "cisa",
    "title": "Danfoss AK-SM 8xxA Series",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
    "ts": "2026-11-24T12:00:00+00:00",
    "snip": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges. The following versions of Danfoss AK-SM 8xxA Series are affected: AK-SM8xxA &lt;=5.4.0 (CVE-2026-129713) CVSS Vendor Equipment v3 9.8 Danfoss AK-SM8xxA 1 Vulne"
+  },
+  {
+   "src": "CISA advisories",
+   "kind": "cisa",
+   "title": "AutomationDirect C-More EA9 Programming Software",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
+   "ts": "2026-11-24T12:00:00+00:00",
+   "snip": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions of AutomationDirect C-More EA"
   },
   {
    "src": "CISA advisories",
@@ -225,14 +233,6 @@
   {
    "src": "CISA advisories",
    "kind": "cisa",
-   "title": "Autonomy Logic OpenPLC Runtime",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-   "ts": "2026-11-19T12:00:00+00:00",
-   "snip": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime &lt;=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy Logic OpenPLC Ru"
-  },
-  {
-   "src": "CISA advisories",
-   "kind": "cisa",
    "title": "Elecbrakes EB2, VM1, ELBC2000",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
    "ts": "2026-11-19T12:00:00+00:00",
@@ -241,11 +241,11 @@
   {
    "src": "CISA advisories",
    "kind": "cisa",
-   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/18/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-   "ts": "2026-11-18T12:00:00+00:00",
-   "snip": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.&nbsp; CVE-2024-10441 Synology DiskStation Manager (DSM) Improper Encoding or Escaping of Output Vulnerability CVE-2026-40217 BerriAI LiteLLM Unprotected Alternate "
+   "title": "Autonomy Logic OpenPLC Runtime",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
+   "ts": "2026-11-19T12:00:00+00:00",
+   "snip": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime &lt;=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy Logic OpenPLC Ru"
   }
  ],
- "generatedAt": "2026-12-08T20:58:40.083136+00:00"
+ "generatedAt": "2026-12-10T08:24:43.755389+00:00"
 }
